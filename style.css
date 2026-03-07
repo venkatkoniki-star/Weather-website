@@ -111,6 +111,9 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.08em;
 }
+.stat-icon{
+    font-size: 32px;
+}
 
 .stat-value { font-size: 32px; font-weight: 500; color: #1a1d23; line-height: 1; }
 .stat-unit  { font-size: 14px; color: #aab0b8; font-weight: 400; }
