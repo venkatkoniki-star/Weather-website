@@ -50,3 +50,4 @@ async function checkWeather(city) {
 search.addEventListener("click", () => {
     checkWeather(input.value.trim());
 });
+
