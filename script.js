@@ -31,6 +31,7 @@ async function checkWeather(city) {
     );
 
     const data = await response.json();
+    console.log(data);
 
     weatherEl.innerHTML = `${Math.round(data.main.temp)}<span class="unit">°C</span>`;
     cityEl.textContent = `${data.name}, ${data.sys.country}`;
